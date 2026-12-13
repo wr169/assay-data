@@ -1,7 +1,7 @@
 {
-    "url":  "https://github.com/wr169/assay-data/releases/download/data-2026-11-29/assay-public-2026-11-29.zip",
-    "sha256":  "bf0fc067bf17f9f67163ca245ec875fe3bdd11a6a1db1cc33d136e3d886af88d",
-    "version":  "2026-11-29",
-    "bytes":  26831310,
-    "file":  "assay-public-2026-11-29.zip"
+    "url":  "https://github.com/wr169/assay-data/releases/download/data-2026-12-13/assay-public-2026-12-13.zip",
+    "sha256":  "ecaed03173112aac7748c0bd3b03355c850c6cdcc984bb55c80612512c85cf13",
+    "version":  "2026-12-13",
+    "bytes":  26871358,
+    "file":  "assay-public-2026-12-13.zip"
 }
